@@ -1,0 +1,9 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Paquetes NuGet (se restauran con "Restaurar paquetes NuGet")
+packages/
